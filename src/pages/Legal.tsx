@@ -12,7 +12,7 @@ const docs: Record<string, Doc> = {
     kicker: "Your data, handled with care",
     updated: "12 February 2026",
     intro:
-      "Elearn Hub Education Pvt. Ltd. (\"Elearn Hub\", \"we\", \"us\") respects your privacy. This policy explains what we collect when you use elearnhub.in, why we collect it, and the control you have.",
+      "learntechly Education Pvt. Ltd. (\"learntechly\", \"we\", \"us\") respects your privacy. This policy explains what we collect when you use elearnhub.in, why we collect it, and the control you have.",
     sections: [
       {
         id: "collect",
@@ -92,7 +92,7 @@ const docs: Record<string, Doc> = {
     kicker: "The agreement between us",
     updated: "12 February 2026",
     intro:
-      "These terms govern your use of Elearn Hub. By creating an account or purchasing a course, you agree to them. If you do not agree, please do not use the platform.",
+      "These terms govern your use of learntechly. By creating an account or purchasing a course, you agree to them. If you do not agree, please do not use the platform.",
     sections: [
       {
         id: "accounts",
@@ -133,7 +133,7 @@ const docs: Record<string, Doc> = {
         id: "ip",
         heading: "5. Intellectual property",
         paras: [
-          "Course materials, assessments and platform design are owned by Elearn Hub or its licensors and are protected by law. You receive a personal learning licence only. Projects you create remain yours; you grant us permission to reference anonymised outcomes for quality reporting.",
+          "Course materials, assessments and platform design are owned by learntechly or its licensors and are protected by law. You receive a personal learning licence only. Projects you create remain yours; you grant us permission to reference anonymised outcomes for quality reporting.",
         ],
       },
       {
@@ -230,7 +230,7 @@ const docs: Record<string, Doc> = {
     kicker: "From payment to first lesson",
     updated: "12 February 2026",
     intro:
-      "All Elearn Hub products are digital. This page explains exactly when and how access is delivered, what is included, and how to fix the most common access issues quickly.",
+      "All learntechly products are digital. This page explains exactly when and how access is delivered, what is included, and how to fix the most common access issues quickly.",
     sections: [
       {
         id: "delivery",
@@ -292,7 +292,7 @@ export default function Legal({ doc: docKey }: { doc: string }) {
   const doc = docs[docKey] ?? docs.terms;
 
   useEffect(() => {
-    document.title = `${doc.title} · Elearn Hub`;
+    document.title = `${doc.title} · learntechly`;
   }, [doc.title]);
 
   return (
@@ -375,7 +375,7 @@ export default function Legal({ doc: docKey }: { doc: string }) {
               <button type="button" onClick={() => navigate("contact")} className="btn btn-sm btn-primary shrink-0">Talk to us</button>
             </div>
             <div className="mt-5 flex items-center justify-between gap-2 border-t border-line-soft pt-4">
-              <p className="text-[0.64rem] text-muted">Elearn Hub Education Pvt. Ltd. · Bengaluru, India</p>
+              <p className="text-[0.64rem] text-muted">learntechly Education Pvt. Ltd. · Bengaluru, India</p>
               <div className="flex gap-2">
                 {docOrder.filter((d) => d !== docKey).slice(0, 2).map((key) => (
                   <a key={key} href={`#/legal/${key}`} className="text-[0.66rem] font-medium text-ink underline-offset-2 hover:underline">{docs[key].title}</a>

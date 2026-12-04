@@ -27,20 +27,20 @@ import MyBookings from "@/pages/MyBookings";
 import AdminCounselling from "@/pages/AdminCounselling";
 
 const titles: Record<string, string> = {
-  home: "Elearn Hub — Learn today's skills. Build tomorrow's career.",
-  courses: "Courses · Elearn Hub",
-  paths: "Career tracks · Elearn Hub",
-  mentor: "AI career mentor · Elearn Hub",
-  reviews: "Learner reviews · Elearn Hub",
-  about: "About us · Elearn Hub",
-  contact: "Contact us · Elearn Hub",
-  cart: "Your bag · Elearn Hub",
-  wishlist: "Wishlist · Elearn Hub",
-  dashboard: "My learning · Elearn Hub",
-  admin: "Admin console · Elearn Hub",
-  counselling: "Counselling · Elearn Hub",
-  "my-bookings": "My Bookings · Elearn Hub",
-  "admin/counselling": "Admin Counselling · Elearn Hub",
+  home: "learntechly — Learn today's skills. Build tomorrow's career.",
+  courses: "Courses · learntechly",
+  paths: "Career tracks · learntechly",
+  mentor: "AI career mentor · learntechly",
+  reviews: "Learner reviews · learntechly",
+  about: "About us · learntechly",
+  contact: "Contact us · learntechly",
+  cart: "Your bag · learntechly",
+  wishlist: "Wishlist · learntechly",
+  dashboard: "My learning · learntechly",
+  admin: "Admin console · learntechly",
+  counselling: "Counselling · learntechly",
+  "my-bookings": "My Bookings · learntechly",
+  "admin/counselling": "Admin Counselling · learntechly",
 };
 
 function NotFound() {
@@ -75,7 +75,7 @@ function Router() {
 
   useEffect(() => {
     const key = base.split("/")[0] || "home";
-    document.title = titles[key] ?? "Elearn Hub";
+    document.title = titles[key] ?? "learntechly";
   }, [base]);
 
   const renderPage = () => {

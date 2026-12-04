@@ -12,7 +12,7 @@ const columns = [
   {
     title: "Company",
     links: [
-      { label: "About Elearn Hub", href: "/about" },
+      { label: "About learntechly", href: "/about" },
       { label: "Contact us", href: "/contact" },
     ],
   },
@@ -112,7 +112,7 @@ export default function Footer() {
         <div className="mt-10 flex flex-col gap-5 border-t border-white/10 pt-6">
           <div className="flex flex-col-reverse items-start justify-between gap-4 md:flex-row md:items-center">
             <p className="text-[0.7rem] text-white/40">
-              © 2026 Elearn Hub Education Pvt. Ltd. All rights reserved. Made with intent in Bengaluru.
+              © 2026 learntechly Education Pvt. Ltd. All rights reserved. Made with intent in Bengaluru.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-[0.66rem] text-white/40">
@@ -121,7 +121,7 @@ export default function Footer() {
             <a href="/legal/refund" className="hover:text-lime">Refund policy</a>
             <a href="/legal/access" className="hover:text-lime">Access & delivery</a>
             <span className="ml-auto max-w-2xl text-white/30">
-              Elearn Hub is an independent learning platform. Course certificates reflect completed project work and are not
+              learntechly is an independent learning platform. Course certificates reflect completed project work and are not
               affiliated with any vendor unless stated. Trademarks belong to their respective owners.
             </span>
           </div>
